@@ -1,10 +1,10 @@
 {
-  "name": "auggie-context-mcp",
+  "name": "@iflow-mcp/aj47-auggie-context-mcp",
   "version": "0.2.0",
   "description": "MCP server exposing Auggie CLI for codebase context retrieval",
   "type": "module",
   "bin": {
-    "auggie-context-mcp": "./dist/index.js"
+    "iflow-mcp-aj47-auggie-context-mcp": "./dist/index.js"
   },
   "files": [
     "dist",
